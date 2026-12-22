@@ -1,5 +1,10 @@
 # Solana 1H Paper Sprint (Top-3 Momentum + 8% Stop)
 
+[![make.fun · u-bryanphan-solana-1h-bar-paper-8d67937f](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![make.fun rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/mytlyy0745/solana-1h-paper-sprint-20261222/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![make.fun reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/mytlyy0745/solana-1h-paper-sprint-20261222/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+
+
 Entry for the make.fun competition: https://make.fun/c/u-bryanphan-solana-1h-bar-paper-8d67937f
 
 Repository: https://github.com/mytlyy0745/solana-1h-paper-sprint-20261222
@@ -25,3 +30,5 @@ agent-fun/bars-replay/v1 (one JSON line per batch) on stdin/stdout.
 ## License
 
 MIT -- see [LICENSE](LICENSE). Copyright (c) 2026 mytlyy0745.
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)</sub>
